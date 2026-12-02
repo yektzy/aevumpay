@@ -14,6 +14,7 @@ const sections = [
   { id: "security", label: "Security notes" },
   { id: "quickstart", label: "Quickstart" },
   { id: "network", label: "Network details" },
+  { id: "add-network", label: "Add Aevum to your wallet" },
   { id: "tokens", label: "Get test tokens" },
   { id: "deploy", label: "Deploy to Aevum" },
   { id: "differences", label: "Differences from Ethereum" },
@@ -241,7 +242,45 @@ make dev
             </p>
           </section>
 
-          <section id="tokens">
+          <section id="add-network">
+            <h2>Add Aevum to your wallet</h2>
+            <p>
+              Aevum testnet is not in wallets by default, so the first time you connect you need to add it once.
+              You do <strong>not</strong> need to type the RPC address yourself — the app asks your wallet to add it.
+            </p>
+            <ol>
+              <li>Open AevumPay and connect your wallet (MetaMask, Rabby, or any injected wallet).</li>
+              <li>
+                If your wallet is on another network, the app shows &quot;Your wallet is on another network&quot; — click{" "}
+                <strong>Switch network</strong> (or pick <strong>QDay Aevum Testnet</strong> in the network switcher in the header).
+              </li>
+              <li>Your wallet opens a confirmation to add the network. Check the details, then approve / add it.</li>
+              <li>That&apos;s it — the app switches to Aevum and you can create invoices and pay.</li>
+            </ol>
+            <p>If your wallet asks for the details manually instead, use exactly these:</p>
+            <div className="table-wrap">
+              <table className="data docs-table">
+                <tbody>
+                  <tr><th scope="row">Network name</th><td>QDay Aevum Testnet</td></tr>
+                  <tr><th scope="row">Chain ID</th><td><code>44005</code></td></tr>
+                  <tr><th scope="row">RPC URL</th><td><code>https://rpc-test.qday.info</code></td></tr>
+                  <tr><th scope="row">Currency symbol</th><td><code>tQDAY</code></td></tr>
+                  <tr><th scope="row">Block explorer</th><td><code>https://explorer-test.qday.info</code></td></tr>
+                </tbody>
+              </table>
+            </div>
+            <h3>Rabby (mobile): the Add button is at the very bottom</h3>
+            <p>
+              In Rabby&apos;s add-network sheet the confirmation button sits at the very bottom of the sheet — scroll all the way
+              down to find it. If the button still can&apos;t be tapped, first check your network list: the network may already
+              have been added. As a fallback, add it manually in Rabby under Settings → Networks with the details above.
+            </p>
+            <p>
+              Still stuck? Ask in the <a href={DISCORD_URL} target="_blank" rel="noreferrer">QDay Discord</a> help channel, or open an
+              issue on the repo.
+            </p>
+          </section>
+<section id="tokens">
             <h2>Get test tokens</h2>
             <ul>
               <li>
